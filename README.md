@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi 👋, I'm Akhilesh Venkiteswaran ⚡</h1>
+  <h1>Hello, I'm Akhilesh Venkiteswaran </h1>
   <h3>AI | Machine Learning | GenAI | Data Science | Problem Solver 🚀</h3>
   <p>
     I'm an <b>AI & Data Science enthusiast from India</b> who loves building intelligent systems, fine-tuning models, and solving challenging problems in <b>Machine Learning, LLMs, and Deep Learning</b>.
